@@ -1,0 +1,6 @@
+outs:
+- md5: 48cdcff204b06258be3adb1294f7c2ac.dir
+  size: 62496160
+  nfiles: 7850
+  hash: md5
+  path: val
